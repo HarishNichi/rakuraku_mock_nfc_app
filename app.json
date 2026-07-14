@@ -2,6 +2,7 @@
   "expo": {
     "name": "rakuraku_mock_nfc_app",
     "slug": "rakuraku_mock_nfc_app",
+    "scheme": "mock-nfc",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -15,10 +16,16 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.harishdeavrayal.rakuraku_mock_nfc_app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d895f370-3490-4d5e-83a2-7c81636b36e5"
+      }
     }
   }
 }
